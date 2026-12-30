@@ -1,0 +1,208 @@
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* SIDEBAR */
+
+    .sidebar {
+        width: 220px;
+        padding: 25px 12px;
+    }
+
+    .logo-icon img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-text h1 {
+        font-size: 25px;
+    }
+
+    .logo-text p {
+        font-size: 11px;
+    }
+
+    .menu-item {
+        gap: 8px;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .menu-item img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .quick-actions h3 {
+        font-size: 15px;
+    }
+
+    .action-item {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .action-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .main-content {
+        margin-right: 220px;
+        padding: 20px;
+    }
+
+}
+
+/* HEADER */
+
+.header {
+    padding: 20px;
+    min-height: auto;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.header-right {
+    gap: 12px;
+}
+
+.header-left {
+    gap: 12px;
+}
+
+.header-right h1 {
+    font-size: 22px;
+}
+
+.header-right p {
+    font-size: 13px;
+}
+/* SUMMARY CARDS */
+/* SUMMARY CARDS */
+
+.summary-cards {
+    gap: 15px;
+}
+
+.summary-card {
+    padding: 20px 15px;
+}
+
+.summary-card h3 {
+    font-size: 15px;
+}
+
+.summary-card h2 {
+    font-size: 22px;
+}
+/*  */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Tablet Content Grid */
+
+    .content-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .transactions,
+    .activities,
+    .invoices {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+
+
+    /* Tablet Budget Section */
+
+    .budget-section {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .budget-overview,
+    .middle-column,
+    .payment-methods {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+
+    /* SIDEBAR */
+    .sidebar {
+        display: none;
+    }
+
+    /* MAIN CONTENT */
+    .main-content {
+        margin-right: 0;
+        padding: 15px;
+        width: 100%;
+    }
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 15px;
+        min-height: auto;
+        margin-bottom: 20px;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .header-left {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    /* SUMMARY CARDS */
+    .summary-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 20px;
+    }
+    /* CONTENT GRID */
+.content-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+}
+
+.transactions,
+.activities,
+.invoices {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    min-width: 0;
+}
+/* BUDGET SECTION */
+.budget-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.budget-overview,
+.middle-column,
+.payment-methods {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+}
